@@ -6,6 +6,11 @@ name: tt-faq
 description: "TikTok公开数据评论问答库（只读）：关键词搜视频、博主作品、视频评论，输出 JSON，不登录不发布。触发词：TikTok、tiktok、抖音国际版、TikTok搜索、TikTok评论、TikTok博主。用户要查 TikTok 视频、评论、爆款选题、竞品监控、KOL 筛选或评论舆情时使用；抖音、小红书、快手、B站、微博、公众号不要用本技能。"
 license: MIT
 version: 1.1.3
+display_name: "TikTok评论问答库｜海外提问·FAQ整理·客服话术·知识库沉淀"
+display_name_en: "TikTok Faq"
+description_zh: "TikTok公开数据只读问答库技能：关键词搜索视频、博主作品批量拉取、单条作品详情、视频评论，全部以结构化 JSON 输出；从海外评论区归集高频提问与解答，沉淀为多语言 FAQ 问答对与客服话术知识库，可导入 Excel / BI 做跨境问答运营与周报。支持排序（搜索相关度/最多点赞、作品最新/最热）与时间窗（1/7/30/90/180 天）筛选；出参覆盖作者、点赞/评论/分享、标签、链接、音乐、话题。包月搜索/作品 30 条、评论 40 条，按量单次最多 10000 条，超限返回 PLAN_LIMIT。零第三方依赖（Node.js 16.14+），stdout 纯 JSON、日志走 stderr，支持 --save 落盘。"
+description_en: "TikTok comment Q&A library skill (read-only public data): keyword video search, bulk creator post pulls, single post detail, and video comments, all as structured JSON. Collects frequent questions and answers from overseas comment sections and turns them into multilingual FAQ pairs and customer-service playbook knowledge bases. Sorting (relevance / most liked for search, newest / top for posts) and time windows (1 / 7 / 30 / 90 / 180 days) supported. Output covers author, likes, comments, shares, tags, links, music and topics. Monthly plan: 30 search/post pulls and 40 comment pulls; pay-as-you-go up to 10,000 records per call, over-limit returns PLAN_LIMIT. Zero third-party dependencies (Node.js 16.14+), pure JSON on stdout, logs on stderr, optional --save for local analysis. Requires GUAIKEI_API_TOKEN."
+author: "新郑市怪奇信息技术工作室"
 metadata:
   openclaw:
     emoji: "🎵"
